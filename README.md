@@ -57,4 +57,11 @@ To combine my IT experience with programming and data analysis skills, continuou
 
 ---
 
+### 📫 Connect with Me
+
+- **GitHub:** [@mahsakarimi-AI](https://github.com/mahsakarimi-AI)
+- **LinkedIn:** [Mahsa Karimi](https://www.linkedin.com/in/mahsakarimi-ai/)
+
+---
+
 Thanks for visiting my profile! 😊
