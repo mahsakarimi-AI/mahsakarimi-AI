@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Mahsa! 👋
 
-<!--
-**mahsakarimi-AI/mahsakarimi-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Data Analysis Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning and building projects with Python, focusing on data analysis, problem-solving, and writing clean, organized code.
+
+### 🚀 Featured Project
+
+**[Bitcoin Market Data Analyzer](https://github.com/mahsakarimi-AI/market-data-analyzer-showcase)**
+
+An interactive Python project for analyzing historical Bitcoin market data.
+
+- Monthly market statistics and comparisons
+- Candlestick intensity analysis
+- Data visualization
+- Interactive desktop dashboard
+
+### 🛠️ Technologies & Tools
+
+- Python
+- CSV Data Processing
+- Matplotlib
+- Tkinter
+- Git & GitHub
+- Pytest
+
+### 🤖 AI-Assisted Development
+
+I use AI tools as learning and development assistants throughout my programming journey.
+
+AI helps me understand concepts, explore solutions, review code, and improve my implementation. I focus on understanding the code, making development decisions, testing solutions, and learning from the process.
+
+### 🌱 Currently Learning
+
+- Python programming
+- Code organization and refactoring
+- Software development practices
+- Data analysis
+
+### 🎯 My Goal
+
+To continuously improve my programming skills by building practical projects and learning through hands-on experience.
+
+---
+
+Thanks for visiting my profile! 😊
