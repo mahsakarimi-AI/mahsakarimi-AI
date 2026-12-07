@@ -8,7 +8,7 @@ I'm an IT professional with experience in hospital software support, SQL databas
 
 ### 💼 Professional Background
 
-- IT support and hospital software systems
+- IT support and hospital information systems
 - Working with SQL databases
 - Creating and working with reports using Crystal Reports
 - Developing practical solutions through programming
